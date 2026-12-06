@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview `game.settings` registration, getters/setters, and Data Manager menu stub.
  */
 

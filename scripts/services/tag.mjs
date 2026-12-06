@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Tag registry: built-ins plus race/subrace/role loaded from `TAG_DATA` journal flags.
  */
 

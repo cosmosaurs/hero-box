@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Optional Web Worker bridge for large image-list filter/search in the data manager.
  */
 

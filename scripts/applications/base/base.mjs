@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview ApplicationV2 base with scroll/focus preservation and debounced events.
  */
 

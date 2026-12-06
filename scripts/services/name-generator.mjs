@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Loads name lists from configured sources at world ready; exposes synchronous `generate()`.
  */
 

@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Client keybinding to toggle the Data Manager.
  */
 

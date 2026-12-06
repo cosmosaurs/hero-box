@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Module id, asset paths, Foundry flag keys, and default image shape.
  */
 

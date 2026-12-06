@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Small Foundry document helpers.
  */
 

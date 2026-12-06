@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Tabbed UI for images, names, tags; optional picker mode for selecting indexed art.
  */
 

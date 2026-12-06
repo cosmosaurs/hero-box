@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Data Manager "Tags" tab: list/filter custom tags and open editor.
  */
 

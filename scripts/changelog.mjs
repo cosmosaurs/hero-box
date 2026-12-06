@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview On version bump, fetches changelog markdown and shows a GM-only dialog.
  */
 

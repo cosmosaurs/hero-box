@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Data Manager "Images" tab: grid, filters, worker offload, selection, previews.
  */
 

@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview DOM-oriented helpers.
  */
 

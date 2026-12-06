@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Sidebar category trees and filter toggle handling for data manager UIs.
  */
 

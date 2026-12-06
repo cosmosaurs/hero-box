@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview `ready` hook: compendium visibility, then source/tag/index/name services in order.
  */
 

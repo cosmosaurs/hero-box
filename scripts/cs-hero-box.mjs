@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Module bootstrap: init hooks, settings, Handlebars helpers; exposes `game.modules` API on ready.
  */
 
