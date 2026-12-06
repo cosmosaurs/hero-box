@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview In-memory index of journal `IMAGE_DATA` entries; optional IndexedDB cache and debounced saves.
  */
 

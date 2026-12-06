@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Random image selection from the tag index with race/subrace weighting.
  */
 

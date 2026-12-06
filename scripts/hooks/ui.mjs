@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Injects create-actor dialog button, actor sheet control, token freeze, opens Actor Config.
  */
 

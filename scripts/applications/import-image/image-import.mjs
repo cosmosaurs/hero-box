@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Bulk or single image import into a target journal with tag inference.
  */
 

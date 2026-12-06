@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Journal page editor for IMAGE_DATA, NAME_DATA, and TAG_DATA flags.
  */
 

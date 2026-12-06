@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Data Manager "Names" tab: list/filter name sets, CRUD, test generation.
  */
 

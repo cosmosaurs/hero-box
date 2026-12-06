@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Configure enabled journal/compendium sources and trigger reindex + name reload.
  */
 

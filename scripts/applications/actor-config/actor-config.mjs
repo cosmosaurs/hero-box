@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Hero Box actor wizard: random vs fixed token, tag or explicit image selection.
  */
 

@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Token lifecycle hooks: roll random art/name on placement, preserve appearance on copy/paste (`Ctrl+C`/`Ctrl+V`).
  */
 

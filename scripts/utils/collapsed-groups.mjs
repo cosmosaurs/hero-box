@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Persists collapsed/open state for data-manager sidebar groups across re-renders and sessions.
  */
 

@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Service singletons barrel (tags, index, sources, picker, names, actors, compendium) and coordinated reload.
  */
 

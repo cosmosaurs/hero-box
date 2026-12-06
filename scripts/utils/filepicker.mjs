@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Filename tag parsing, FilePicker wrappers, and portrait URL helpers.
  */
 

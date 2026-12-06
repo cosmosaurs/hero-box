@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Tag categories, built-in gender/age ids, and helpers.
  */
 

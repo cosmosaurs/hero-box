@@ -1,4 +1,4 @@
-**
+/**
  * @fileoverview Actor and prototype-token creation; random token rolls on `preCreateToken`.
  */
 
