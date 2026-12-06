@@ -2,7 +2,7 @@
  * @fileoverview Module bootstrap: init hooks, settings, Handlebars helpers; exposes `game.modules` API on ready.
  */
 
-import { MODULE_ID } from './constants/index.mjs';
+import { MODULE_ID, SELECTION_MODE } from './constants/index.mjs';
 import { logger, setLogLevel } from './utils/index.mjs';
 import { registerAllHooks } from './hooks/index.mjs';
 import { openActorConfig, freezeTokenAsActor } from './hooks/ui.mjs';
@@ -247,7 +247,7 @@ export const API = {
       other: toTagArray(criteria.other),
       otherExclude: toTagArray(criteria.otherExclude),
       mode: options.mode ?? criteria.mode ?? 'fixed',
-      selectionMode: criteria.selectionMode ?? (selectedImageUuids.length > 0 ? 'manual' : 'tag'),
+      selectionMode: criteria.selectionMode ?? (selectedImageUuids.length > 0 ? SELECTION_MODE.IMAGE : SELECTION_MODE.TAG),
       selectedImageUuids,
       sourceActor,
       actorName: options.name ?? criteria.actorName ?? criteria.name ?? '',

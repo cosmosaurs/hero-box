@@ -111,7 +111,7 @@ class ActorService {
 
     const forceRoll = Boolean(createOptions?.csHeroBoxForceRoll);
     if (!forceRoll) {
-      if (getFlag(token, FLAGS.TOKEN_ROLLED)) {
+      if (getFlag(token, FLAGS.TOKEN_ROLLED) === true) {
         logger.debug('Skipping random roll for already-rolled token (copy/paste or move):', token.name);
         return false;
       }
@@ -404,7 +404,7 @@ class ActorService {
     }
 
     const isWorldActor = !actorDoc.pack;
-    const hasLocalOverride = isWorldActor && Boolean(getFlag(actorDoc, FLAGS.LOCAL_OVERRIDE));
+    const hasLocalOverride = isWorldActor && getFlag(actorDoc, FLAGS.LOCAL_OVERRIDE) === true;
 
     if (isWorldActor && !hasLocalOverride) {
       const sourceEntry = this.getCompendiumSourceEntry(actorDoc);
@@ -716,13 +716,23 @@ class ActorService {
       actorData.prototypeToken = {
         displayName: CONST.TOKEN_DISPLAY_MODES.HOVER,
         actorLink: false,
-        flags: {
-          [MODULE_ID]: {
-            [`-=${FLAGS.TOKEN_ROLLED}`]: null,
-            [`-=${FLAGS.ROLLED_IMAGE_UUID}`]: null,
-          },
-        },
       };
+
+      if (existingActor) {
+        const existingTokenFlags = existingActor.prototypeToken?.flags?.[MODULE_ID];
+        if (existingTokenFlags && typeof existingTokenFlags === 'object') {
+          const flagRemovals = {};
+          if (FLAGS.TOKEN_ROLLED in existingTokenFlags) {
+            flagRemovals[`-=${FLAGS.TOKEN_ROLLED}`] = null;
+          }
+          if (FLAGS.ROLLED_IMAGE_UUID in existingTokenFlags) {
+            flagRemovals[`-=${FLAGS.ROLLED_IMAGE_UUID}`] = null;
+          }
+          if (Object.keys(flagRemovals).length > 0) {
+            actorData.prototypeToken.flags = { [MODULE_ID]: flagRemovals };
+          }
+        }
+      }
     } else {
       const imageTags = imageData.tags ?? [];
       const nicknameChance = (input.nicknameChance ?? 50) / 100;
